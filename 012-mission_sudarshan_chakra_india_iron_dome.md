@@ -11,9 +11,7 @@ Every real photo and video clip used in this documentary, with its author and li
 | [Advanced Air Defence missile test on 26 July 2010.jpg](https://commons.wikimedia.org/wiki/File:Advanced_Air_Defence_missile_test_on_26_July_2010.jpg) | Ministry of Defence, Government of India | GODL-India |
 | [Akash Indian Army.jpg](https://commons.wikimedia.org/wiki/File:Akash_Indian_Army.jpg) | Ministry of Defence | GODL-India |
 | [Akash MK-1S missile test on 27 May 2019 - 1.jpg](https://commons.wikimedia.org/wiki/File:Akash_MK-1S_missile_test_on_27_May_2019_-_1.jpg) | Ministry of Defence | GODL-India |
-| [Akash MK-1S missile test on 27 May 2019 - 2.jpg](https://commons.wikimedia.org/wiki/File:Akash_MK-1S_missile_test_on_27_May_2019_-_2.jpg) | Ministry of Defence | GODL-India |
 | [Akash NG being flight tested.jpg](https://commons.wikimedia.org/wiki/File:Akash_NG_being_flight_tested.jpg) | Ministry of Defence | GODL-India |
-| [Akash SAM Missile at Defence Expo.jpg](https://commons.wikimedia.org/wiki/File:Akash_SAM_Missile_at_Defence_Expo.jpg) | Yeddulas | CC BY-SA 4.0 |
 | [Akash Surface to Air Missile System successfully flight tested at the Integrated Test Range (ITR), Chandipur.jpg](https://commons.wikimedia.org/wiki/File:Akash_Surface_to_Air_Missile_System_successfully_flight_tested_at_the_Integrated_Test_Range_(ITR),_Chandipur.jpg) | Ministry of Defence | GODL-India |
 | [Akash missile 11.jpg](https://commons.wikimedia.org/wiki/File:Akash_missile_11.jpg) | Adbh266 | CC BY-SA 4.0 |
 | [Akash missile of the Indian Air force.jpg](https://commons.wikimedia.org/wiki/File:Akash_missile_of_the_Indian_Air_force.jpg) | Indian Air Force | GODL-India |
@@ -26,7 +24,6 @@ Every real photo and video clip used in this documentary, with its author and li
 | [Akash-Prime SAM.jpg](https://commons.wikimedia.org/wiki/File:Akash-Prime_SAM.jpg) | Ministry of Defence | GODL-India |
 | [BARAK MX missile launcher of the Cyprus National Guard 01.jpg](https://commons.wikimedia.org/wiki/File:BARAK_MX_missile_launcher_of_the_Cyprus_National_Guard_01.jpg) | Stelios P.cy | CC BY 4.0 |
 | [Barak-8 missile firing by Kolkata class destroyer.jpg](https://commons.wikimedia.org/wiki/File:Barak-8_missile_firing_by_Kolkata_class_destroyer.jpg) | Government of India | GODL-India |
-| [D.R.D.O AKASH Surface to Air Missile Weapon System model, National Military Memorial, Bengaluru, India (Ank Kumar, Infosys Limited) 01.jpg](https://commons.wikimedia.org/wiki/File:D.R.D.O_AKASH_Surface_to_Air_Missile_Weapon_System_model,_National_Military_Memorial,_Bengaluru,_India_(Ank_Kumar,_Infosys_Limited)_01.jpg) | Ank Kumar | CC BY-SA 4.0 |
 | [DRDO Integrated Air Defence Weapon System (IADWS) maiden flight test, Odisha, August 2025.webm](https://commons.wikimedia.org/wiki/File:DRDO_Integrated_Air_Defence_Weapon_System_(IADWS)_maiden_flight_test,_Odisha,_August_2025.webm) | PIB , Ministry of Defence, India Government of India | GODL-India |
 | [DRDO successfully conducts three flight-trials of Very Short Range Air Defence System (VSHORADS) missile on February 27, 2026.jpg](https://commons.wikimedia.org/wiki/File:DRDO_successfully_conducts_three_flight-trials_of_Very_Short_Range_Air_Defence_System_(VSHORADS)_missile_on_February_27,_2026.jpg) | Ministry of Defence | GODL-India |
 | [DRDO's Ballistic Missile Defence interceptor being launched for an ASAT test on 27 March 2019.jpg](https://commons.wikimedia.org/wiki/File:DRDO's_Ballistic_Missile_Defence_interceptor_being_launched_for_an_ASAT_test_on_27_March_2019.jpg) | Ministry of Defence | GODL-India |
