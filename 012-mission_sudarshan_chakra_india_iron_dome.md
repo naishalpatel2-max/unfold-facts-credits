@@ -35,6 +35,7 @@ Every real photo and video clip used in this documentary, with its author and li
 | [Medium Range Surface to Air Missile successfully test launched on December 23, 2020.jpg](https://commons.wikimedia.org/wiki/File:Medium_Range_Surface_to_Air_Missile_successfully_test_launched_on_December_23,_2020.jpg) | Ministry of Defence | GODL-India |
 | [Medium Range Surface to Air Missile successfully test launched on March 30, 2022.jpg](https://commons.wikimedia.org/wiki/File:Medium_Range_Surface_to_Air_Missile_successfully_test_launched_on_March_30,_2022.jpg) | Ministry of Defence | GODL-India |
 | [Moscow 2012 Victory Day Parade Rehearsal, S-400 launchers, Russia.jpg](https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal,_S-400_launchers,_Russia.jpg) | Vyacheslav Argenberg | CC BY 4.0 |
+| [QRSAM test.webm](https://commons.wikimedia.org/wiki/File:QRSAM_test.webm) | Ministry of Defence | CC BY-SA 4.0 |
 | [QRSAM tested on 23 August 2025.jpg](https://commons.wikimedia.org/wiki/File:QRSAM_tested_on_23_August_2025.jpg) | Ministry of Defence | GODL-India |
 | [QRSAM tested on 23 December 2019 (2).jpg](https://commons.wikimedia.org/wiki/File:QRSAM_tested_on_23_December_2019_(2).jpg) | Ministry of Defence | GODL-India |
 | [QRSAM tested on 23 December 2019.jpg](https://commons.wikimedia.org/wiki/File:QRSAM_tested_on_23_December_2019.jpg) | Ministry of Defence | GODL-India |
