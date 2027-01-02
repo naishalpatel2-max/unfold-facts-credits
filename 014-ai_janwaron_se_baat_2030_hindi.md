@@ -71,5 +71,5 @@ Every real photo and video clip used in this documentary, with its author and li
 **Also used**
 
 - 3D maps (where shown): AWS Terrain Tiles (Mapzen); imagery NASA Blue Marble Next Generation (NASA GIBS, public domain) and/or Sentinel-2 cloudless 2016 by EOX (CC BY 4.0, contains modified Copernicus Sentinel data).
-- Music: "Elegy" by Wayne Jones (YouTube Audio Library).
-- Graphics are original. A few pet clips are representative stock footage from Pixabay (Pixabay Content License), labelled on screen. Narration uses an AI voice.
+- Music: Music: "Elegy" by Wayne Jones (YouTube Audio Library).
+- Graphics are original. Narration uses an AI voice.
